@@ -32,3 +32,5 @@
       Element Call with a path prefix other than '/' is not supported yet.
       You have configured matrix_element_call_path_prefix to '{{ matrix_element_call_path_prefix }}'.
   when: "matrix_element_call_path_prefix != '/'"
+
+# Update: 2025-10-10
